@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net8.0</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <PackageId>Datacircle</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Datacircle</Authors>
+    <Company>Datacircle</Company>
+    <Product>Datacircle</Product>
+    <Title>Datacircle: find the best GTM APIs</Title>
+    <Description>.NET client for the Datacircle API: find the best GTM APIs. No key. The best providers for each kind of API: address validation, amazon product, amazon search, app store, app store review, app store search, backlink, business verification, capterra review, company discovery, company enrichment, company funding, company hierarchy, domain authority, ebay product, email finder, email verification, g2 review, gemini scraper, github repository, google ai mode scraper, google play, google shopping product, image search, keyword research, linkedin company data, linkedin company search, linkedin job search, linkedin people search, linkedin person recommendation, linkedin profile, linkedin profile post, local business search, news, people enrichment, phone finder, phone validation, ranked keywords, related keywords, serp, similar people, web scraping, web search, website traffic, x twitter post, x twitter profile and youtube channel APIs.</Description>
+    <PackageTags>datacircle;api;api-client;gtm;address-validation-api;amazon-product-api;amazon-search-api;app-store-api;app-store-review-api;app-store-search-api;backlink-api;business-verification-api;capterra-review-api;company-discovery-api;company-enrichment-api;company-funding-api;company-hierarchy-api;domain-authority-api;ebay-product-api;email-finder-api;email-verification-api;g2-review-api;gemini-scraper-api;github-repository-api;google-ai-mode-scraper-api;google-play-api;google-shopping-product-api;image-search-api;keyword-research-api;linkedin-company-data-api;linkedin-company-search-api;linkedin-job-search-api;linkedin-people-search-api;linkedin-person-recommendation-api;linkedin-profile-api;linkedin-profile-post-api;local-business-search-api;news-api;people-enrichment-api;phone-finder-api;phone-validation-api;ranked-keywords-api;related-keywords-api;serp-api;similar-people-api;web-scraping-api;web-search-api;website-traffic-api;x-twitter-post-api;x-twitter-profile-api;youtube-channel-api;</PackageTags>
+    <PackageProjectUrl>https://datacircle.dev</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/waynehamadi/datacircle-dotnet</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'netstandard2.0'">
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+  </ItemGroup>
+
+</Project>
